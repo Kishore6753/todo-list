@@ -1,0 +1,187 @@
+2026-01-06 07:16:22,362 - Knowledge - INFO - Created shared MongoDB connection pool
+2026-01-06 07:16:22,362 - Knowledge - INFO - Starting Knowledge Graph processing with 20 threads
+2026-01-06 07:16:22,365 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2026-01-06 07:16:22,365 - Knowledge - INFO - Knowledge Graph concurrency configuration: workers=20, max_batch_size=10, max_concurrent_llm_calls=50
+2026-01-06 07:16:23,622 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2026-01-06 07:16:23,623 - Knowledge - WARNING - ❌ load_from_redis method not found - Redis support not attached
+2026-01-06 07:16:23,625 - Knowledge - INFO - load persisted knowledge: begin
+2026-01-06 07:16:23,629 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2026-01-06 07:16:23,630 - Knowledge - INFO - load persisted knowledge: end
+2026-01-06 07:16:23,630 - Knowledge - WARNING - No persisted knowledge found. Files will be queued during start()
+2026-01-06 07:16:23,642 - Knowledge - INFO - Redis support added with prefix knowledge:b7477ho:
+2026-01-06 07:16:23,704 - Knowledge - INFO - Starting knowledge initialization for ID: Lf5bf4-b7477ho
+2026-01-06 07:16:23,705 - Knowledge - INFO - 🔍 Checking Redis for build_id: b7477ho
+2026-01-06 07:16:23,705 - Knowledge - INFO - 🔍 Full session ID: Lf5bf4-b7477ho
+2026-01-06 07:16:23,705 - Knowledge - INFO - 🔍 Redis prefix will be: knowledge:b7477ho:
+2026-01-06 07:16:23,706 - Knowledge - INFO - 🔍 Using attached load_from_redis() method
+2026-01-06 07:16:23,706 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2026-01-06 07:16:23,706 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b7477ho
+2026-01-06 07:16:23,713 - Knowledge - WARNING - ❌ No Redis cache found
+2026-01-06 07:16:23,721 - Knowledge - INFO - 📁 Loading knowledge from disk...
+2026-01-06 07:16:23,768 - Knowledge - INFO - load persisted docinfo: begin
+2026-01-06 07:16:23,770 - Knowledge - INFO - load persisted docinfo: end
+2026-01-06 07:16:23,771 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2026-01-06 07:16:23,771 - Knowledge - INFO - ✅ load_from_redis method found - attempting Redis load
+2026-01-06 07:16:23,772 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2026-01-06 07:16:23,772 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b7477ho
+2026-01-06 07:16:23,778 - Knowledge - WARNING - ❌ No Redis cache found
+2026-01-06 07:16:23,778 - Knowledge - INFO - ❌ Redis load returned False - falling back to file loading
+2026-01-06 07:16:23,779 - Knowledge - INFO - load persisted knowledge: begin
+2026-01-06 07:16:23,781 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2026-01-06 07:16:23,781 - Knowledge - INFO - load persisted knowledge: end
+2026-01-06 07:16:23,781 - Knowledge - INFO - 📁 Disk load complete in 0.06s
+2026-01-06 07:16:23,782 - Knowledge - INFO - Populating ingest queue with source files...
+2026-01-06 07:16:23,802 - Knowledge - INFO - Added 16 files from /app/data/T0002/195465/b7477ho/todo-list to ingest queue
+2026-01-06 07:16:23,802 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 159, Duration: 0ms
+2026-01-06 07:16:23,803 - Knowledge - INFO - Worker kw1 created using shared MongoDB connection pool
+2026-01-06 07:16:23,804 - Knowledge - INFO - knowledge worker kw1 start
+2026-01-06 07:16:23,804 - Knowledge - INFO - Worker kw2 created using shared MongoDB connection pool
+2026-01-06 07:16:23,805 - Knowledge - INFO - [kw1] Queue=16, InProgress=0, PendingWorkers=0/1, Completed=0/16 (0.0%)
+2026-01-06 07:16:23,806 - Knowledge - INFO - knowledge worker kw2 start
+2026-01-06 07:16:23,806 - Knowledge - INFO - Worker kw3 created using shared MongoDB connection pool
+2026-01-06 07:16:23,806 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=16, active_workers=0/2
+2026-01-06 07:16:23,807 - Knowledge - INFO - knowledge worker kw3 start
+2026-01-06 07:16:23,808 - Knowledge - INFO - [kw2] Queue=16, InProgress=0, PendingWorkers=0/2, Completed=0/16 (0.0%)
+2026-01-06 07:16:23,808 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/195465/b7477ho/todo-list/test/edit-clear.test.js
+2026-01-06 07:16:23,808 - Knowledge - INFO - Worker kw4 created using shared MongoDB connection pool
+2026-01-06 07:16:23,809 - Knowledge - INFO - [kw3] Queue=12, InProgress=0, PendingWorkers=1/3, Completed=0/16 (0.0%)
+2026-01-06 07:16:23,809 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=16, active_workers=1/3
+2026-01-06 07:16:23,810 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/test/edit-clear.test.js (ext=.js, size=1334)
+2026-01-06 07:16:23,810 - Knowledge - INFO - knowledge worker kw4 start
+2026-01-06 07:16:23,811 - Knowledge - INFO - Worker kw5 created using shared MongoDB connection pool
+2026-01-06 07:16:23,811 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=12, active_workers=1/4
+2026-01-06 07:16:23,812 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/195465/b7477ho/todo-list/src/js/elements.js
+2026-01-06 07:16:23,813 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/195465/b7477ho/todo-list/test/todo-item.test.js
+2026-01-06 07:16:23,814 - Knowledge - INFO - [kw4] Queue=8, InProgress=0, PendingWorkers=2/4, Completed=0/16 (0.0%)
+2026-01-06 07:16:23,814 - Knowledge - INFO - knowledge worker kw5 start
+2026-01-06 07:16:23,815 - Knowledge - INFO - Worker kw6 created using shared MongoDB connection pool
+2026-01-06 07:16:23,815 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/195465/b7477ho/todo-list/src/js/eventListeners.js
+2026-01-06 07:16:23,816 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/src/js/elements.js (ext=.js, size=315)
+2026-01-06 07:16:23,816 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/test/todo-item.test.js (ext=.js, size=847)
+2026-01-06 07:16:23,817 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=8, active_workers=3/5
+2026-01-06 07:16:23,817 - Knowledge - INFO - [kw5] Queue=4, InProgress=0, PendingWorkers=3/5, Completed=0/16 (0.0%)
+2026-01-06 07:16:23,819 - Knowledge - INFO - knowledge worker kw6 start
+2026-01-06 07:16:23,819 - Knowledge - INFO - Worker kw7 created using shared MongoDB connection pool
+2026-01-06 07:16:23,820 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/src/js/eventListeners.js (ext=.js, size=1237)
+2026-01-06 07:16:23,820 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/195465/b7477ho/todo-list/src/js/renderMethod.js
+2026-01-06 07:16:23,821 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/195465/b7477ho/todo-list/src/css/index.css
+2026-01-06 07:16:23,821 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/195465/b7477ho/todo-list/webpack.config.js
+2026-01-06 07:16:23,822 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=4, active_workers=4/6
+2026-01-06 07:16:23,823 - Knowledge - INFO - knowledge worker kw7 start
+2026-01-06 07:16:23,823 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/195465/b7477ho/todo-list/src/index.js
+2026-01-06 07:16:23,823 - Knowledge - INFO - Worker kw8 created using shared MongoDB connection pool
+2026-01-06 07:16:23,824 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/src/js/renderMethod.js (ext=.js, size=1088)
+2026-01-06 07:16:23,824 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/src/css/index.css (ext=.css, size=2489)
+2026-01-06 07:16:23,825 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 159, Duration: 0ms
+2026-01-06 07:16:23,825 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/webpack.config.js (ext=.js, size=825)
+2026-01-06 07:16:23,826 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/src/index.js (ext=.js, size=345)
+2026-01-06 07:16:23,826 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/195465/b7477ho/todo-list/src/js/handlers.js
+2026-01-06 07:16:23,827 - Knowledge - INFO - knowledge worker kw8 start
+2026-01-06 07:16:23,827 - Knowledge - INFO - Worker kw9 created using shared MongoDB connection pool
+2026-01-06 07:16:23,828 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/195465/b7477ho/todo-list/src/js/updateMethods.js
+2026-01-06 07:16:23,828 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/195465/b7477ho/todo-list/MIT.md
+2026-01-06 07:16:23,828 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 4ms
+2026-01-06 07:16:23,829 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/195465/b7477ho/todo-list/src/index.html
+2026-01-06 07:16:23,829 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/195465/b7477ho/todo-list/src/js/list-remove-handlers.js
+2026-01-06 07:16:23,831 - Knowledge - INFO - knowledge worker kw9 start
+2026-01-06 07:16:23,831 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/src/js/updateMethods.js (ext=.js, size=394)
+2026-01-06 07:16:23,831 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/MIT.md (ext=.md, size=1032)
+2026-01-06 07:16:23,831 - Knowledge - INFO - Worker kw10 created using shared MongoDB connection pool
+2026-01-06 07:16:23,832 - Knowledge - INFO - Progress: 0.0% | Files: 0/16 | Rate: 0.00 files/sec | Queue: 0
+2026-01-06 07:16:23,833 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/src/js/list-remove-handlers.js (ext=.js, size=836)
+2026-01-06 07:16:23,833 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/src/index.html (ext=.html, size=780)
+2026-01-06 07:16:23,834 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/195465/b7477ho/todo-list/jest.config.js
+2026-01-06 07:16:23,834 - Knowledge - INFO - knowledge worker kw10 start
+2026-01-06 07:16:23,845 - Knowledge - INFO - Worker kw11 created using shared MongoDB connection pool
+2026-01-06 07:16:23,857 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/195465/b7477ho/todo-list/package.json
+2026-01-06 07:16:23,857 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/src/js/handlers.js (small file (2477 bytes))
+2026-01-06 07:16:23,858 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/jest.config.js (ext=.js, size=50)
+2026-01-06 07:16:23,859 - Knowledge - INFO - knowledge worker kw11 start
+2026-01-06 07:16:23,860 - Knowledge - INFO - Worker kw12 created using shared MongoDB connection pool
+2026-01-06 07:16:23,861 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/package.json (ext=.json, size=945)
+2026-01-06 07:16:23,861 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/195465/b7477ho/todo-list/README.md
+2026-01-06 07:16:23,868 - Knowledge - INFO - Fast-tracked /app/data/T0002/195465/b7477ho/todo-list/README.md (ext=.md, size=3451)
+2026-01-06 07:16:23,869 - Knowledge - INFO - knowledge worker kw12 start
+2026-01-06 07:16:23,869 - Knowledge - INFO - Worker kw13 created using shared MongoDB connection pool
+2026-01-06 07:16:23,871 - Knowledge - INFO - knowledge worker kw13 start
+2026-01-06 07:16:23,871 - Knowledge - INFO - Worker kw14 created using shared MongoDB connection pool
+2026-01-06 07:16:23,873 - Knowledge - INFO - knowledge worker kw14 start
+2026-01-06 07:16:23,874 - Knowledge - INFO - Worker kw15 created using shared MongoDB connection pool
+2026-01-06 07:16:23,875 - Knowledge - INFO - knowledge worker kw15 start
+2026-01-06 07:16:23,876 - Knowledge - INFO - Worker kw16 created using shared MongoDB connection pool
+2026-01-06 07:16:23,877 - Knowledge - INFO - knowledge worker kw16 start
+2026-01-06 07:16:23,941 - Knowledge - INFO - Processing batch of 4 files
+2026-01-06 07:16:23,941 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/src/js/eventListeners.js
+2026-01-06 07:16:23,942 - Knowledge - INFO - Processing batch of 4 files
+2026-01-06 07:16:23,942 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/webpack.config.js
+2026-01-06 07:16:23,944 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/MIT.md
+2026-01-06 07:16:23,945 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/src/index.js
+2026-01-06 07:16:23,946 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/src/index.html
+2026-01-06 07:16:23,948 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/jest.config.js
+2026-01-06 07:16:23,948 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/package.json
+2026-01-06 07:16:23,949 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/README.md
+2026-01-06 07:16:23,961 - Knowledge - INFO - Processing batch of 4 files
+2026-01-06 07:16:24,012 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/test/edit-clear.test.js
+2026-01-06 07:16:24,079 - Knowledge - INFO - Processing batch of 4 files
+2026-01-06 07:16:24,080 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/src/js/elements.js
+2026-01-06 07:16:24,125 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/test/todo-item.test.js
+2026-01-06 07:16:24,187 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/src/js/renderMethod.js
+2026-01-06 07:16:24,244 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/src/css/index.css
+2026-01-06 07:16:24,247 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/src/js/handlers.js
+2026-01-06 07:16:24,362 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/src/js/updateMethods.js
+2026-01-06 07:16:24,364 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/195465/b7477ho/todo-list/src/js/list-remove-handlers.js
+2026-01-06 07:16:24,925 - Knowledge - INFO - Knowledge creation complete
+2026-01-06 07:16:24,925 - Knowledge - INFO - ==================================================
+2026-01-06 07:16:24,926 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2026-01-06 07:16:24,926 - Knowledge - INFO - ==================================================
+2026-01-06 07:16:24,927 - Knowledge - INFO - Total processing time: 2.57 seconds (0.04 minutes)
+2026-01-06 07:16:24,927 - Knowledge - INFO - Files processed: 0
+2026-01-06 07:16:24,927 - Knowledge - INFO - Processing rate: 0.00 files/second
+2026-01-06 07:16:24,927 - Knowledge - INFO - 
+[TIME_BREAKDOWN]
+2026-01-06 07:16:24,928 - Knowledge - INFO - File Reading: 0.00s (0.0%)
+2026-01-06 07:16:24,928 - Knowledge - INFO - LLM Processing: 0.00s (0.0%)
+2026-01-06 07:16:24,928 - Knowledge - INFO - MongoDB Operations: 0.00s (0.0%)
+2026-01-06 07:16:24,928 - Knowledge - INFO - Redis Operations: 0.00s (0.0%)
+2026-01-06 07:16:24,928 - Knowledge - INFO - WebSocket Communication: 0.00s (0.1%)
+2026-01-06 07:16:24,929 - Knowledge - INFO - Other Overhead: 2.56s (99.9%)
+2026-01-06 07:16:24,929 - Knowledge - INFO - 
+[LLM_STATS]
+2026-01-06 07:16:24,929 - Knowledge - INFO - Total LLM calls: 0
+2026-01-06 07:16:24,929 - Knowledge - INFO - Average LLM response time: 0ms
+2026-01-06 07:16:24,929 - Knowledge - INFO - Average prompt tokens: 0.0
+2026-01-06 07:16:24,929 - Knowledge - INFO - Average completion tokens: 0.0
+2026-01-06 07:16:24,929 - Knowledge - INFO - Total prompt tokens: 0
+2026-01-06 07:16:24,929 - Knowledge - INFO - Total completion tokens: 0
+2026-01-06 07:16:24,931 - Knowledge - INFO - Total LLM cost: $0.0000
+2026-01-06 07:16:24,932 - Knowledge - INFO - 
+[DATABASE_STATS]
+2026-01-06 07:16:24,932 - Knowledge - INFO - MongoDB operations: 0
+2026-01-06 07:16:24,932 - Knowledge - INFO - Redis operations: 0
+2026-01-06 07:16:24,932 - Knowledge - INFO - 
+[COMMUNICATION_STATS]
+2026-01-06 07:16:24,933 - Knowledge - INFO - WebSocket messages sent: 3
+2026-01-06 07:16:24,933 - Knowledge - INFO - Average message size: 106.0 bytes
+2026-01-06 07:16:24,933 - Knowledge - INFO - 
+[WORKER_STATS]
+2026-01-06 07:16:24,934 - Knowledge - INFO - 
+[FILE_TYPE_STATS]
+2026-01-06 07:16:24,934 - Knowledge - INFO - 
+[SLOWEST_FILES]
+2026-01-06 07:16:24,935 - Knowledge - INFO - ==================================================
+2026-01-06 07:16:24,935 - Knowledge - INFO - ==================================================
+2026-01-06 07:16:24,935 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2026-01-06 07:16:24,936 - Knowledge - INFO - ==================================================
+2026-01-06 07:16:24,936 - Knowledge - INFO - Total processing time: 2.64 seconds (0.04 minutes)
+2026-01-06 07:16:24,936 - Knowledge - INFO - Files processed: 16 of 16
+2026-01-06 07:16:24,937 - Knowledge - INFO - Processing rate: 6.05 files/second
+2026-01-06 07:16:24,937 - Knowledge - INFO - WebSocket messages sent: 1
+2026-01-06 07:16:24,937 - Knowledge - INFO - MongoDB operations: 16
+2026-01-06 07:16:24,937 - Knowledge - INFO - Average MongoDB ops per file: 1.00
+2026-01-06 07:16:24,938 - Knowledge - INFO - LLM costs: $0.0000
+2026-01-06 07:16:24,938 - Knowledge - INFO - Prompt tokens: 0
+2026-01-06 07:16:24,938 - Knowledge - INFO - Completion tokens: 0
+2026-01-06 07:16:24,939 - Knowledge - INFO - Updating org costs, total cost: 0
+2026-01-06 07:16:27,232 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 242, Duration: 0ms
+2026-01-06 07:16:27,233 - Knowledge - INFO - Saving knowledge to Redis...
+2026-01-06 07:16:27,248 - Knowledge - INFO - Knowledge saved to Redis successfully
