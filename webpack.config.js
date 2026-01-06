@@ -16,6 +16,11 @@ module.exports = {
     hot: true,
     compress: true,
     historyApiFallback: true,
+
+    // Allow access from the hosted preview/proxy domain used by the workspace environment.
+    // This resolves the "Invalid Host header" error from webpack-dev-server.
+    host: '0.0.0.0',
+    allowedHosts: 'all',
   },
   plugins: [
     new HtmlWebpackPlugin({
